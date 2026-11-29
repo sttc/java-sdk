@@ -1,3 +1,7 @@
+/*
+ * SPDX-FileCopyrightText: Copyright (c) 2014-2026, stateful.co
+ * SPDX-License-Identifier: MIT
+ */
 package co.stateful.mock;
 
 import co.stateful.Counter;
