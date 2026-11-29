@@ -23,6 +23,9 @@ import lombok.ToString;
 @EqualsAndHashCode
 final class MkCounter implements Counter {
 
+    /**
+     * The counter value.
+     */
     private final AtomicLong value = new AtomicLong();
 
     @Override
@@ -40,4 +43,3 @@ final class MkCounter implements Counter {
         return this.value.addAndGet(delta);
     }
 }
-
