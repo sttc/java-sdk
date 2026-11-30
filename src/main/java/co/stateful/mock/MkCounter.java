@@ -1,4 +1,5 @@
 
+
 /*
  * SPDX-FileCopyrightText: Copyright (c) 2014-2026, stateful.co
  * SPDX-License-Identifier: MIT
@@ -34,14 +35,13 @@ final class MkCounter implements Counter {
     }
 
     @Override
-    private final AtomicLong value;
-public void set(final long number) {
-    this.value.set(number);
-}
-    
+    public void set(final long number) {
+        this.value.set(number);
+    }
 
     @Override
     public long incrementAndGet(final long delta) {
         return this.value.addAndGet(delta);
     }
 }
+
