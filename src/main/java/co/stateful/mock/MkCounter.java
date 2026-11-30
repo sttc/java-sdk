@@ -34,9 +34,11 @@ final class MkCounter implements Counter {
     }
 
     @Override
-    public void set(final long value) {
-        this.value.set(value);
-    }
+    private final AtomicLong value;
+public void set(final long number) {
+    this.value.set(number);
+}
+    
 
     @Override
     public long incrementAndGet(final long delta) {
