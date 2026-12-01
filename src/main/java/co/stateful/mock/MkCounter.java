@@ -27,7 +27,7 @@ final class MkCounter implements Counter {
     /**
      * The counter value.
      */
-    private final AtomicLong value = new AtomicLong();
+    private final AtomicLong current = new AtomicLong();
 
     @Override
     public String name() {
@@ -36,12 +36,13 @@ final class MkCounter implements Counter {
 
     @Override
     public void set(final long number) {
-        this.value.set(number);
+        this.current.set(number);
     }
 
     @Override
     public long incrementAndGet(final long delta) {
-        return this.value.addAndGet(delta);
+        return this.current.addAndGet(delta);
     }
 }
+
 
